@@ -50,7 +50,7 @@ export default function AboutTop({ onNavigate }: Props) {
             {...fadeInLeft}
             className=" w-full md:w-1/2 flex flex-col px-10 md:px-4 xl:px-16"
           >
-            <p className="aboutMe-line text-neutral-300 font-thin font-poppins text-end text-[10px]">
+            <p className="aboutMe-line text-neutral-300 font-manrope font-normal text-end text-[10px]">
               ///////////////// About_Me
             </p>
             <p className="aboutMe-name-line text-neutral-400 flex flex-col font-manrope text-2xl md:text-3xl">

@@ -2,9 +2,9 @@ import { useRef, useCallback } from "react";
 import type { Section } from "../types/sections";
 
 export function useSectionScroll() {
-  const aboutRef = useRef<HTMLDivElement | null>(null);
-  const skillRef = useRef<HTMLDivElement | null>(null);
-  const projectRef = useRef<HTMLDivElement | null>(null);
+  const aboutRef = useRef<HTMLElement | null>(null);
+  const skillRef = useRef<HTMLElement | null>(null);
+  const projectRef = useRef<HTMLElement | null>(null);
 
   const scrollTo = useCallback((section: Section) => {
     const map = {

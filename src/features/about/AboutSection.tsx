@@ -3,7 +3,7 @@ import { forwardRef } from "react";
 import AboutLayout from "./layouts/AboutLayout";
 import { ABOUT_BOTTOM_ICONS as ICONS } from "./data/AboutItems.data";
 
-const AboutSection = forwardRef<HTMLDivElement, Props>(function AboutSection(
+const AboutSection = forwardRef<HTMLElement, Props>(function AboutSection(
   { onNavigate }: Props,
   ref,
 ) {
