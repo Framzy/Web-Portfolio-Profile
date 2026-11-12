@@ -9,7 +9,7 @@ export default function AboutBottomIcon({ icon }: Props) {
     <img
       className="w-full h-auto"
       src={icon.src}
-      alt={icon.alt}
+      alt=""
       loading="lazy"
       decoding="async"
     />

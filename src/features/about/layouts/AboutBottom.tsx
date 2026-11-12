@@ -20,9 +20,9 @@ export default function AboutBottom({ ICONS }: Props) {
   return (
     <motion.div
       {...fadeInTop}
-      className="w-4/5 flex items-center justify-center mx-auto"
+      className="w-4/5 flex items-center justify-center mx-auto pb-10"
     >
-      <div className="grid grid-cols-1 md:grid-cols-2 py-10 box-border gap-14">
+      <div className="w-full xl:w-2/3 grid grid-cols-1 md:grid-cols-2 py-10 box-border gap-16">
         {/* Education */}
         <div className="flex flex-col gap-1">
           <div className="flex flex-row gap-4 min-h-8 items-center">
@@ -31,7 +31,7 @@ export default function AboutBottom({ ICONS }: Props) {
                 <AboutBottomIcon icon={iconMap.education} />
               )}
             </div>
-            <p className="text-[#39EEFA] text-md">Education</p>
+            <h3 className="text-[#39EEFA] text-base">Education</h3>
           </div>
 
           <div className="flex flex-col font-manrope h-fit gap-1 ml-9 lg:ml-12">
@@ -52,7 +52,9 @@ export default function AboutBottom({ ICONS }: Props) {
                 <AboutBottomIcon icon={iconMap.experience} />
               )}
             </div>
-            <p className="text-[#39EEFA] text-md">Experience & Certificate</p>
+            <h3 className="text-[#39EEFA] text-base">
+              Experience & Certificate
+            </h3>
           </div>
 
           <div className="flex flex-col font-manrope h-fit gap-1 ml-9 lg:ml-11">
@@ -74,7 +76,7 @@ export default function AboutBottom({ ICONS }: Props) {
                 <AboutBottomIcon icon={iconMap.languages} />
               )}
             </div>
-            <p className="text-[#39EEFA] text-md">Languages</p>
+            <h3 className="text-[#39EEFA] text-base">Languages</h3>
           </div>
 
           <div className="flex flex-col font-manrope h-fit gap-1 ml-9 lg:ml-11 w-fit">
@@ -87,7 +89,7 @@ export default function AboutBottom({ ICONS }: Props) {
             <div className="w-5 lg:w-7">
               {iconMap.hobbies && <AboutBottomIcon icon={iconMap.hobbies} />}
             </div>
-            <p className="text-[#39EEFA] text-md">Hobbies & Interest</p>
+            <h3 className="text-[#39EEFA] text-base">Hobbies & Interest</h3>
           </div>
 
           <div className="flex flex-row flex-wrap font-bold ml-10 xl:ml-12 gap-4">

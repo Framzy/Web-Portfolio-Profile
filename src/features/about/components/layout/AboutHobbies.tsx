@@ -7,7 +7,7 @@ export default function AboutHobbies() {
         <img
           className="w-auto h-full"
           src={item.src}
-          alt={item.alt}
+          alt=""
           loading="lazy"
           decoding="async"
         />
