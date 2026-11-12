@@ -5,7 +5,7 @@ export default function ProfileImage() {
     <img
       className="w-full h-auto"
       src={ProfileImg}
-      alt="profile image"
+      alt="Portrait of Farden Ramzy Muharram"
       fetchPriority="high"
       decoding="async"
     />

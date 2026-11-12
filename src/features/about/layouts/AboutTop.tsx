@@ -23,9 +23,9 @@ export default function AboutTop({ onNavigate }: Props) {
       >
         <div className="w-full flex flex-col items-center justify-center box-border gap-2">
           <div className="w-full flex items-center justify-center md:justify-center box-border">
-            <p className="text-[#39EEFA] font-manrope font-bold text-4xl md:text-5xl lg:text-6xl tracking-wide text-center">
+            <h1 className="text-[#39EEFA] font-manrope font-bold text-4xl md:text-5xl lg:text-6xl tracking-wide text-center">
               SOFTWARE <span className="text-white">DEVELOPER</span>
-            </p>
+            </h1>
           </div>
           <div className="w-full flex items-center justify-center md:justify-start box-border">
             <p className="text-white font-manrope text-xs md:text-sm">
@@ -35,7 +35,7 @@ export default function AboutTop({ onNavigate }: Props) {
         </div>
       </motion.div>
 
-      <div className="flex flex-col w-5/6 md:w-4/6 mx-auto box-border py-10">
+      <div className="flex flex-col w-5/6 xl:w-4/6 mx-auto box-border py-10 ">
         <div className="flex flex-col md:flex-row justify-center box-border gap-6 md:gap-0">
           <motion.div
             {...fadeInRight}
@@ -53,10 +53,10 @@ export default function AboutTop({ onNavigate }: Props) {
             <p className="aboutMe-line text-neutral-300 font-manrope font-normal text-end text-[10px]">
               ///////////////// About_Me
             </p>
-            <p className="aboutMe-name-line text-neutral-400 flex flex-col font-manrope text-2xl md:text-3xl">
+            <h2 className="aboutMe-name-line text-neutral-400 flex flex-col font-manrope text-2xl md:text-3xl">
               HELLO
               <span className="text-white">I’M FARDEN RAMZY MUHARRAM</span>
-            </p>
+            </h2>
             <PersonalDescription />
             <div className="box-border flex flex-row justify-start gap-5 mt-5 text-xs lg:text-sm">
               <ContactMeButton />
