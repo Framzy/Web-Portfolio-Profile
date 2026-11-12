@@ -19,6 +19,7 @@ export default function Navbar({ onNavigate }: Props) {
 
   const menuRef = useRef<HTMLDivElement | null>(null);
   const btnRef = useRef<HTMLButtonElement | null>(null);
+  const connectRef = useRef<HTMLLIElement | null>(null);
 
   useEffect(() => {
     function onClick(e: MouseEvent) {
@@ -31,6 +32,16 @@ export default function Navbar({ onNavigate }: Props) {
         !btnRef.current.contains(target)
       ) {
         setOpen(false);
+      }
+
+      if (
+        openConnect &&
+        connectRef.current &&
+        !connectRef.current.contains(target) &&
+        btnRef.current &&
+        !btnRef.current.contains(target)
+      ) {
+        setOpenConnect(false);
       }
     }
 
@@ -50,11 +61,11 @@ export default function Navbar({ onNavigate }: Props) {
   }, [open, openConnect]);
 
   useEffect(() => {
-    document.body.style.overflow = open || openConnect ? "hidden" : "";
+    document.body.style.overflow = open ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
     };
-  }, [open, openConnect]);
+  }, [open]);
 
   const closeMobileMenu = () => {
     setOpen(false);
@@ -79,10 +90,10 @@ export default function Navbar({ onNavigate }: Props) {
     <nav className="bg-[#0A090F] border-b border-[#8A8A8A] relative z-50">
       <div className="max-w-5/6 md:max-w-4/5 mx-auto h-16 flex items-center justify-between gap-4">
         <div className="flex items-center md:w-50 lg:w-57 ">
-          <h1 className=" text-white font-bold font-vollkorn">FRAMZY.</h1>
+          <span className=" text-white font-bold font-vollkorn">FRAMZY.</span>
         </div>
 
-        <ul className="hidden md:flex items-center gap-7 xl:gap-12 text-white font-manrope text-sm ">
+        <ul className="hidden md:flex items-center gap-3 lg:gap-6 xl:gap-12 text-white font-manrope text-sm ">
           {NAV_ITEMS.map((item) => (
             <li key={item.section}>
               <button
@@ -96,7 +107,7 @@ export default function Navbar({ onNavigate }: Props) {
             </li>
           ))}
 
-          <li className="relative">
+          <li ref={connectRef} className="relative">
             <button
               type="button"
               onClick={toggleConnect}
@@ -142,6 +153,8 @@ export default function Navbar({ onNavigate }: Props) {
 
       <div
         id="mobile-menu"
+        inert={!open}
+        aria-hidden={!open}
         ref={menuRef}
         className={`md:hidden fixed inset-x-4 top-16 z-40 transition-all transform duration-200 delay-75 ${
           open
@@ -167,6 +180,8 @@ export default function Navbar({ onNavigate }: Props) {
             <li>
               <button
                 type="button"
+                aria-expanded={openConnect}
+                aria-controls="connect-section"
                 onClick={toggleConnect}
                 className={`navbar-navItem w-full text-left flex justify-between items-center ${
                   openConnect ? "text-[#39EEFA]" : ""
@@ -175,6 +190,8 @@ export default function Navbar({ onNavigate }: Props) {
                 CONNECT
                 <RxCaretDown
                   size={16}
+                  aria-hidden="true"
+                  focusable="false"
                   className={`ml-2 transition-transform delay-75 duration-200 ${
                     openConnect ? "rotate-180" : ""
                   }`}

@@ -13,8 +13,8 @@ export default function ConnectDesktop({ openConnect }: Props) {
         transition-all duration-300 delay-75 ease-in-out transform 
         ${
           openConnect
-            ? "opacity-100 scale-100"
-            : "opacity-0 scale-95 pointer-events-none"
+            ? "opacity-100 scale-100 translate-y-0"
+            : "opacity-0 scale-70 -translate-y-15 pointer-events-none"
         }
       `}
     >
