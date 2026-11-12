@@ -16,12 +16,12 @@ import LanguagesIcon from "../../../assets/about/images/icons/languages_icon.web
 import HobbiesIcon from "../../../assets/about/images/icons/hobbies_icon.webp";
 
 export const HOBBIES_ITEMS: HobbiesItem[] = [
-  { src: codingIcon, alt: "Programming icon", label: "Programming" },
-  { src: GameIcon, alt: "Gaming icon", label: "Gaming" },
-  { src: MusicIcon, alt: "Music icon", label: "Music" },
-  { src: MovieIcon, alt: "Movie icon", label: "Movies" },
-  { src: FootballIcon, alt: "Football icon", label: "Football" },
-  { src: TravelIcon, alt: "Travel icon", label: "Traveling" },
+  { src: codingIcon, label: "Programming" },
+  { src: GameIcon, label: "Gaming" },
+  { src: MusicIcon, label: "Music" },
+  { src: MovieIcon, label: "Movies" },
+  { src: FootballIcon, label: "Football" },
+  { src: TravelIcon, label: "Traveling" },
 ];
 
 export const LANGUAGES_ITEMS: LanguagesItem[] = [
@@ -30,10 +30,10 @@ export const LANGUAGES_ITEMS: LanguagesItem[] = [
 ];
 
 export const ABOUT_BOTTOM_ICONS: AboutBottomIcon[] = [
-  { id: "education", src: EducationIcon, alt: "education icon" },
-  { id: "experience", src: ExperienceIcon, alt: "experience icon" },
-  { id: "languages", src: LanguagesIcon, alt: "languages icon" },
-  { id: "hobbies", src: HobbiesIcon, alt: "hobbies icon" },
+  { id: "education", src: EducationIcon },
+  { id: "experience", src: ExperienceIcon },
+  { id: "languages", src: LanguagesIcon },
+  { id: "hobbies", src: HobbiesIcon },
 ];
 
 export const Personal_Description: PersonalDescription =
