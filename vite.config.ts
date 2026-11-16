@@ -1,9 +1,15 @@
-import { defineConfig } from "vite";
+import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  assetsInclude: ["**/*.pdf"], // ← Tambahkan ini
-  publicDir: "public", // ← Pastikan ini ada
+  assetsInclude: ["**/*.pdf"],
+  publicDir: "public",
+
+  test: {
+    environment: "jsdom",
+    setupFiles: ["./src/test/setup.ts"],
+    clearMocks: true,
+  },
 });
