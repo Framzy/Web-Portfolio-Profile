@@ -12,6 +12,7 @@ export default function AboutLanguages() {
           <div
             style={{ width: `${item.percentage}%` }}
             className="h-full rounded-2xl bg-[#39EEFA]"
+            aria-hidden="true"
           />
         </div>
         <p className="text-zinc-400 text-xs">{item.percentage}%</p>
