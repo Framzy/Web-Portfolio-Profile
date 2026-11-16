@@ -1,22 +1,11 @@
 import { motion } from "framer-motion";
-import type { AboutBottomIcon as IconType } from "../types";
+import { ABOUT_BOTTOM_ICONS as ICONS } from "../data/AboutItems.data";
 import { fadeInTop } from "../../../utils/motionVariants.ts";
 import AboutLanguages from "../components/layout/AboutLanguages";
 import AboutHobbies from "../components/layout/AboutHobbies";
 import AboutBottomIcon from "../components/ui/AboutBottomIcon";
 
-type Props = {
-  ICONS: IconType[];
-};
-
-export default function AboutBottom({ ICONS }: Props) {
-  const iconMap = {
-    education: ICONS.find((icon) => icon.id === "education"),
-    experience: ICONS.find((icon) => icon.id === "experience"),
-    languages: ICONS.find((icon) => icon.id === "languages"),
-    hobbies: ICONS.find((icon) => icon.id === "hobbies"),
-  };
-
+export default function AboutBottom() {
   return (
     <motion.div
       {...fadeInTop}
@@ -27,9 +16,7 @@ export default function AboutBottom({ ICONS }: Props) {
         <div className="flex flex-col gap-1">
           <div className="flex flex-row gap-4 min-h-8 items-center">
             <div className="w-5 lg:w-8">
-              {iconMap.education && (
-                <AboutBottomIcon icon={iconMap.education} />
-              )}
+              {ICONS.education && <AboutBottomIcon src={ICONS.education} />}
             </div>
             <h3 className="text-[#39EEFA] text-base">Education</h3>
           </div>
@@ -48,9 +35,7 @@ export default function AboutBottom({ ICONS }: Props) {
         <div className="flex flex-col gap-1">
           <div className="flex flex-row gap-4 min-h-8 items-center">
             <div className="w-5 lg:w-6">
-              {iconMap.experience && (
-                <AboutBottomIcon icon={iconMap.experience} />
-              )}
+              {ICONS.experience && <AboutBottomIcon src={ICONS.experience} />}
             </div>
             <h3 className="text-[#39EEFA] text-base">
               Experience & Certificate
@@ -72,9 +57,7 @@ export default function AboutBottom({ ICONS }: Props) {
         <div className="flex flex-col gap-1">
           <div className="flex flex-row gap-4 min-h-8 items-center">
             <div className="w-5 lg:w-7">
-              {iconMap.languages && (
-                <AboutBottomIcon icon={iconMap.languages} />
-              )}
+              {ICONS.languages && <AboutBottomIcon src={ICONS.languages} />}
             </div>
             <h3 className="text-[#39EEFA] text-base">Languages</h3>
           </div>
@@ -87,7 +70,7 @@ export default function AboutBottom({ ICONS }: Props) {
         <div className="flex flex-col gap-1">
           <div className="flex flex-row gap-4 min-h-8 items-center">
             <div className="w-5 lg:w-7">
-              {iconMap.hobbies && <AboutBottomIcon icon={iconMap.hobbies} />}
+              {ICONS.hobbies && <AboutBottomIcon src={ICONS.hobbies} />}
             </div>
             <h3 className="text-[#39EEFA] text-base">Hobbies & Interest</h3>
           </div>

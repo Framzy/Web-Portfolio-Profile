@@ -1,14 +1,12 @@
-import type { AboutBottomIcon as IconType } from "../../types";
-
 type Props = {
-  icon: IconType;
+  src: string;
 };
 
-export default function AboutBottomIcon({ icon }: Props) {
+export default function AboutBottomIcon({ src }: Props) {
   return (
     <img
       className="w-full h-auto"
-      src={icon.src}
+      src={src}
       alt=""
       loading="lazy"
       decoding="async"
